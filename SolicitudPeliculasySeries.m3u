@@ -1,5 +1,26 @@
 #EXTM3U
 
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/z0W5pVSriAZnm5BJ2BKxFKPXlh9.jpg" group-title="Películas",Hamnet (+13) (2025) ¹
+http://goovdme.967sd1f.homes/vod/C571368CC14E40289C8394A6F0639999_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/7FGnuUdNLcdYtDjg3XP69ejXEhq.jpg" group-title="Películas",Una Vida Privada (+17) (2025) ¹
+http://goovdme.967sd1f.homes/vod/BD3B897551C24411A1B6EEE2349424C5_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/pY44IjFr3KMe4arWh6TjsB24zCx.jpg" group-title="Películas",Golden Kamuy: Asalto a la prisión de Abashiri (+16) (2026) ¹
+http://goovdme.967sd1f.homes/vod/0A936D54775E4E1285756FA234508FA7_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/3QtI4pEuYoBZkzWE4ypJiACDMRv.jpg" group-title="Películas",Heartstopper para Siempre (+15) (2026) ¹
+http://goovdme.967sd1f.homes/vod/17440FE1520245DC985A829561C23237_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/rR7ZLMQqBur5v54zuEAkYbYQ1YL.jpg" group-title="Películas",23.000 Vidas (+13) (2026) ¹
+http://goovdme.967sd1f.homes/vod/F8184963C63141FF8ED5BA144D3AD75C_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/enkyq1gVdQqWaCyAFjFIxjlKvNW.jpg" group-title="Películas",72 Horas (+17) (2026) ¹
+http://goovdme.967sd1f.homes/vod/A44DE5463D784599A59CF4C6DCA82BC4_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/yUoiUOZWayJIz5I2LEtGzUnWidu.jpg" group-title="Películas",Enola Holmes 3 (+13) (2026) ¹
+http://goovdme.967sd1f.homes/vod/0E6696AA5AA04BF385E992E7857F5007_media.ts
+
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/vu2JdkMHWmM4I6I14N3q9CALtwm.jpg" group-title="Películas",Los Juegos del Hambre (+13) (2012)
 http://velive.lat:8080/movie/Nexp328737/29971731/498721.mp4
 
