@@ -1,5 +1,11 @@
 #EXTM3U
 
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/vwqX6FGzUfzbmb6iO0HJv1uT9KZ.jpg" group-title="Películas",Miguel Ángel Blanco: Las 48 Horas que lo Cambiaron Todo (+13) (2026) ¹
+http://goovdme.967sd1f.homes/vod/8DE25A096D71427F955564A733DDE0CA_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/vwqX6FGzUfzbmb6iO0HJv1uT9KZ.jpg" group-title="Películas",El Cobrador de Deudas (+17) (2026)
+http://helapizzagt.com:8080/movie/Danielgomez12/q62bb@!/1141997.mkv
+
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/z0W5pVSriAZnm5BJ2BKxFKPXlh9.jpg" group-title="Películas",Hamnet (+13) (2025) ¹
 http://goovdme.967sd1f.homes/vod/C571368CC14E40289C8394A6F0639999_media.ts
 
