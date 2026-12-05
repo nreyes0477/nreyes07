@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/ivYFhvboETdd46mK2MNVjTLWvpz.jpg" group-title="Películas",Misión Bolsa Mágica (TP) (2026) ¹
+http://goovdme.967sd1f.homes/vod/DA1B2237745547ECBDEAB5B89BB0D177_media.ts
+
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/3YMd9Ogae4rDKLWuAZFuse9xhc5.jpg" group-title="Películas",Amos del Universo (+13) (2026) ¹
 http://goovdme.967sd1f.homes/vod/04C961FE7A144AD28C5CA93C809D30E1_media.ts
 
