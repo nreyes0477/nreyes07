@@ -76,8 +76,8 @@ https://p6.vimeos.zip/hls2/02/00015/226zbhxz2hp4_,n,h,.urlset/master.m3u8?t=Zoef
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/zi37vgWUmbZBFtCMHlLZWGTVAG9.jpg" group-title="Películas",El Expreso del Miedo (+15) (2013)
 http://cdn-abc.xyz:2086/movie/CanalesVen/NF8sq6nCEq/441355.mkv
 
-#EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/l1o3J00LWiPOklNzi4elOh30xL8.jpg" group-title="Películas",Lluvia de Hamburguesas 2 (TP) (2013)
-http://velive.lat:8080/movie/Nexp328737/29971731/201312.mkv
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/l1o3J00LWiPOklNzi4elOh30xL8.jpg" group-title="Películas",Lluvia de Hamburguesas 2 (TP) (2013) ¹
+http://goovdme.967sd1f.homes/vod/0FA4889A4BAA496CAAFA01C8BED1ED08_media.ts
 
 #EXTINF:-1 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/tYZ0SvlKOEj6BMHD8gfufRRd1sm.jpg" group-title="Películas",El Corazón de la Bestia (+13) (2026) ¹
 http://yuwc.swzablvpm.com/vod/767D4C99888444E5870185918DDF6C7F_media.ts
@@ -91,8 +91,8 @@ http://domtvs.dyndns.tv:8080/movie/teocontenido/zzwcXpSufJ/643464.mp4
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/uD8uCTTdrsfFmRI468vB8FMoe9T.jpg" group-title="Películas",Coyote vs Acme (TP) (2026) ¹
 http://yuwc.swzablvpm.com/vod/4FD65BE53DB84F0CA614010053F7C58A_media.ts
 
-#EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/sf2ke1nwFOLLcwLZiXu9VaMMv8e.jpg" group-title="Películas",La Odisea (+15) (2026)
-http://weibplus.is:80/movie/ArguedasJuan34/VCp8GFFeJ5/1192556.mkv
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/sf2ke1nwFOLLcwLZiXu9VaMMv8e.jpg" group-title="Películas",La Odisea (+15) (2026) ¹
+http://goovdme.967sd1f.homes/vod/035DC8C1084744C6AB570AECCE0699D3_media.ts
 
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/ogIobMbmXuL7k3qnba76hUms8lQ.jpg" group-title="Películas",La Misma Luna (+14) (2007) ¹
 http://yuwc.swzablvpm.com/vod/1BC00716B75D4AEA939F097F8021F591_media.ts
