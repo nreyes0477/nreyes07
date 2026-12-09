@@ -1,5 +1,30 @@
 #EXTM3U
 
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/q6exuX7UvwxxTtXMsiqysmeEKrF.jpg" group-title="Películas",The Dink (+13) (2026) ¹
+http://goovdme.967sd1f.homes/vod/54D4C591F8C049B183EB5B128EA33A16_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/ysl8oasOwWMUXDhTNTXyxfhpvZf.jpg" group-title="Películas",The Dutchman (+17) (2026) 
+http://redworld.pro:8880/movie/Hugomilanca23/nBHgLydNfnzB/554653.mp4
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/ifAjGY6hCPZr5tsPwdTuzRiGL9w.jpg" group-title="Películas",Red de Mentiras (+17) (2026) 
+http://redworld.pro:8880/movie/Hugomilanca23/nBHgLydNfnzB/561514.mp4
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/hflipaW7mtfKZM9WFEyzUdFsgSk.jpg" group-title="Películas",Scream 7 (+17) (2026) ¹
+http://goovdme.967sd1f.homes/vod/2EB7E64CD90546A0B14E5689FB586935_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/kCyX5Q5RQo3J156aFUHafX9RPpo.jpg" group-title="Películas",65 (+13) (2023) ¹
+http://goovdme.967sd1f.homes/vod/17D99405E3FE49F5A46CB087363C827F_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/fpjcoRT254YHrIWCaEuS0VNW5zv.jpg" group-title="Películas",Nunca Debimos Entrar (+13) (2026) 
+http://redworld.pro:8880/movie/Hugomilanca23/nBHgLydNfnzB/554795.mp4
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/b5bxk31khqSIgCby5mo8YVQrGoq.jpg" group-title="Películas",Primate (+17) (2026) ¹
+http://goovdme.967sd1f.homes/vod/D442454C84A04FDEA6AB6E53480AB5A3_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/jb9e1Up9W9DQ3n8bwBJACOLHrHY.jpg" group-title="Películas",No Entres (+17) (2026) 
+http://redworld.pro:8880/movie/Hugomilanca23/nBHgLydNfnzB/554790.mp4
+
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/ivYFhvboETdd46mK2MNVjTLWvpz.jpg" group-title="Películas",Misión Bolsa Mágica (TP) (2026) ¹
 http://goovdme.967sd1f.homes/vod/DA1B2237745547ECBDEAB5B89BB0D177_media.ts
 
