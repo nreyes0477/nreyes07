@@ -3,6 +3,9 @@
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/meeJFQYBfOUifRmdKkUcaNm6WFI.jpg" group-title="Películas",El Grinch (TP) (2018) ¹
 http://goovdme.967sd1f.homes/vod/06EEB3EEFC614A44AC86613AFB0DBB52_media.ts
 
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/l1o3J00LWiPOklNzi4elOh30xL8.jpg" group-title="Películas",Lluvia de Hamburguesas 2 (TP) (2013) ¹
+http://goovdme.967sd1f.homes/vod/0FA4889A4BAA496CAAFA01C8BED1ED08_media.ts
+
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/bNDlyIGk1lSzPHTT0xwzcl91YwJ.jpg" group-title="Películas",Toy Story 5 (TP) (2026) ¹
 http://goovdme.967sd1f.homes/vod/7C966ABC70F54FEBAC0644D653D57BD4_media.ts
 
@@ -11,6 +14,9 @@ http://yuwc.swzablvpm.com/vod/70C8C3BD9ED948859D42ABB9D763CF65_media.ts
 
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/wA6vwsCLU65SDB6JOo3h0TsejmS.jpg" group-title="Películas",Frozen 2 (TP) (2009) ¹
 http://yuwc.swzablvpm.com/vod/9C7A91119FBC4506BE8F59CF6DCE88E0_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/3Wg1LBCiTEXTxRrkNKOqJyyIFyF.jpg" group-title="Películas",Zootopia 2 (TP) (2025) ¹
+http://yuwc.swzablvpm.com/vod/0C8310BC4B6D458784B5128692B0B04D_media.ts
 
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/q6exuX7UvwxxTtXMsiqysmeEKrF.jpg" group-title="Películas",The Dink (+13) (2026) ¹
 http://goovdme.967sd1f.homes/vod/54D4C591F8C049B183EB5B128EA33A16_media.ts
@@ -87,9 +93,6 @@ https://p6.vimeos.zip/hls2/02/00015/226zbhxz2hp4_,n,h,.urlset/master.m3u8?t=Zoef
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/zi37vgWUmbZBFtCMHlLZWGTVAG9.jpg" group-title="Películas",El Expreso del Miedo (+15) (2013)
 http://cdn-abc.xyz:2086/movie/CanalesVen/NF8sq6nCEq/441355.mkv
 
-#EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/l1o3J00LWiPOklNzi4elOh30xL8.jpg" group-title="Películas",Lluvia de Hamburguesas 2 (TP) (2013) ¹
-http://goovdme.967sd1f.homes/vod/0FA4889A4BAA496CAAFA01C8BED1ED08_media.ts
-
 #EXTINF:-1 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/tYZ0SvlKOEj6BMHD8gfufRRd1sm.jpg" group-title="Películas",El Corazón de la Bestia (+13) (2026) ¹
 http://yuwc.swzablvpm.com/vod/767D4C99888444E5870185918DDF6C7F_media.ts
 
@@ -131,9 +134,6 @@ http://181.119.212.170:25461/movie/Allanchavez/Allanchavez/33759.mkv
 
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/cuXscQfRr1KLknkqNVObkAA7HyE.jpg" group-title="Películas",Bob Esponja: En Busca de los Pantalones Cuadrados (TP) (2025)
 http://181.119.212.170:25461/movie/Allanchavez/Allanchavez/36166.mkv
-
-#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/3Wg1LBCiTEXTxRrkNKOqJyyIFyF.jpg" group-title="Películas",Zootopia 2 (TP) (2025)
-http://181.119.212.170:25461/movie/Allanchavez/Allanchavez/37644.mkv
 
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/2UdeIFlCk0OlvkmQEZb0PSdNUWf.jpg" group-title="Películas",Wicked: Para Siempre (TP) (2025)
 http://181.119.212.170:25461/movie/Allanchavez/Allanchavez/34307.mkv
