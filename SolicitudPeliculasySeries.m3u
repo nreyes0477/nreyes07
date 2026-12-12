@@ -1,5 +1,20 @@
 #EXTM3U
 
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/wC6xZ7Tuy0O4gFAYjEdV6RTlZOb.jpg" group-title="Películas",El Final de la Calle Oak (+13) (2026) ¹
+http://goovdme.967sd1f.homes/vod/965468BA92864D318C09008836B2B819_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/w1yi8gVgxVsKw0CiHf79078Weia.jpg" group-title="Películas",La Noche del Demonio: Están entre Nosotros (+13) (2026) ¹
+http://goovdme.967sd1f.homes/vod/E167CE2F0564455D8B8DD28B0AED528B_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/z86nxkWPIi5ImUmtlb1oSYAQS83.jpg" group-title="Películas",Código Venganza (+17) (2026) ¹
+http://goovdme.967sd1f.homes/vod/4E889E02759A4B01AD1BBCD8ED474A5D_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/my8euQR37XeJ8lfLz3XgBR03R45.jpg" group-title="Películas",La Captura (+15) (2026) ¹
+http://goovdme.967sd1f.homes/vod/7D251F6F501F4BDEA87C33ABDC025055_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/4EP1qTvFc4qoVNLKeXJn452XoqD.jpg" group-title="Películas",La Última Casa (+13) (2026) ¹
+http://goovdme.967sd1f.homes/vod/69806558DA2045DFBE2A0A846A9FAF6F_media.ts
+
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg" group-title="Películas",Minions & Monstruos (TP) (2026) ¹
 http://goovdme.967sd1f.homes/vod/CEA64AF1B48042E5A121C98201263D00_media.ts
 
