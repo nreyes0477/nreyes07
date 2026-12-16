@@ -1,9 +1,22 @@
 #EXTM3U
 
-#EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/wC6xZ7Tuy0O4gFAYjEdV6RTlZOb.jpg" group-title="Películas",Black Box: Vuelo 298 (TP) (2026) ¹
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/u1TRR7nNGztsazSu7CdsTQRHCac.jpg" group-title="Películas",Digger (+17) (2026) 
+http://weibplus.is:80/movie/ArguedasJuan34/VCp8GFFeJ5/1835837.mkv
 
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/5j1YUuamobLACkzlkzvWfNuzFNg.jpg" group-title="Películas",Verity (+17) (2026) ¹
+http://goovdme.967sd1f.homes/vod/FE9DFA54E16642C48CD90C3CC88C5AA3_media.ts
 
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/2Ri2XV184UXEPh7WhEAEJ1e7hkc.jpg" group-title="Películas",Street Fighter (+13) (2026) ¹
+http://goovdme.967sd1f.homes/vod/24A4AD63CAA44F23944168DF09DD47B1_media.ts
 
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/s0glYKWUTBFJ55o1ahOmixmaGnc.jpg" group-title="Películas",Shaun El Cordero (TP) (2026) ¹
+http://goovdme.967sd1f.homes/vod/D5F6EF7D341D424090C892B944D96C3F_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/nBZewChwmdk7L7MCN4wwDrtNMwn.jpg" group-title="Películas",El Bosque Salvaje (+13) (2026) ¹
+http://goovdme.967sd1f.homes/vod/3E2B2F9A215840BC9F367EE729A84567_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/im8xonKaLmgN004ZzPR0Vx0bRY5.jpg" group-title="Películas",Madre Siniestra (+17) (2026) ¹
+http://goovdme.967sd1f.homes/vod/3492C398403B4E0DAE65193389B51D34_media.ts
 
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/lkWqvj24NG3vEgu19ZQ9erG3Vj7.jpg" group-title="Películas",Hope El Primer Impacto (+15) (2026) ¹
 http://goovdme.967sd1f.homes/vod/C528C72D39F149D1AFB08214604594CC_media.ts
