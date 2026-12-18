@@ -1,5 +1,17 @@
 #EXTM3U
 
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/3SqUP1VhwQJXMokXn346cR8Wi0a.jpg" group-title="Películas",Klara y El Sol (+13) (2026) ¹
+http://goovdme.967sd1f.homes/vod/9BC9CA1C49044EAB99F0D3670C572CBC_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/AgsErFEoihn9KxqoomXASFAPtkK.jpg" group-title="Películas",Ser Heumann (+17) (2026) ¹
+http://yuwc.swzablvpm.com/vod/4B90FC4F926F483DA31FBD9FFB0896E4_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/4EEuqprSmPmQhgRfGlqzlL97R2b.jpg" group-title="Películas",Quasimodo El Alma de París (+16) (2026) ¹
+http://goovdme.967sd1f.homes/vod/D1D6F614525A446FA51939B63F664CF0_media.ts
+
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/uuNN0iLZvscxyuLrJmshVvuZDKX.jpg" group-title="Películas",El Ser Querido (+13) (2026) ¹
+http://goovdme.967sd1f.homes/vod/D1D6F614525A446FA51939B63F664CF0_media.ts
+
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/u1TRR7nNGztsazSu7CdsTQRHCac.jpg" group-title="Películas",Digger (+17) (2026) 
 http://weibplus.is:80/movie/ArguedasJuan34/VCp8GFFeJ5/1835837.mkv
 
