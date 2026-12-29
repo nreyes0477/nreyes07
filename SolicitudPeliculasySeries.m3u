@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-0 tvg-chno="1" tvg-logo="https://image.tmdb.org/t/p/original/4jRot2NRomzavXjVEAu0XUMhHnS.jpg" group-title="Películas",Hotel Mumbai (+15) (2019) ¹
+http://goovdme.967sd1f.homes/vod/E1ECB703C4DE4538AD5ABECA703FA06F_media.ts
+
 #EXTINF:-0 tvg-chno="1" tvg-logo="https://media.themoviedb.org/t/p/w440_and_h660_face/7UEVdJtLlqKpdUikM9TgEMTevnu.jpg" group-title="Películas",Pinocho Desatado (🔞) (2026) 
 http://cdn-abc.xyz:2086/movie/CanalesVen/NF8sq6nCEq/458924.mkv
 
